@@ -67,15 +67,21 @@ pluggable payments. **[Live store](https://black-wave-0aaf4010f.7.azurestaticapp
   kanban with revocable JWT auth, React SPA over a .NET 10 API,
   [try it live](https://salmon-field-054249810.7.azurestaticapps.net) — demo
   account is on the sign-in page
+- **[RecipeVault](https://github.com/bgard68/recipe-vault)** — a recipe book with
+  a meal plan, shopping list and share links: React over a .NET 11 API and
+  Cosmos DB, with no stored database keys and over 3,400 automated tests,
+  [try it live](https://yellow-flower-0913ee710.4.azurestaticapps.net/?demo) —
+  the demo needs no signup
 
-Everything above is .NET 10 / C# — with React front ends on ToDoApp,
-WidgetWorks and Sentinel, and Angular on LotteryApp — except ClaudeChessApp,
+Everything above is C# — .NET 11 on RecipeVault, .NET 10 on the others — with
+React front ends on RecipeVault, ToDoApp, WidgetWorks and Sentinel, and Angular
+on LotteryApp — except ClaudeChessApp,
 which is React and TypeScript with no backend at all, the BI simulator, which
 is deliberately dependency-free Python, and the data structures studio, which is
 zero-dependency vanilla JavaScript. All of it is CI-gated: CodeQL across the
 board, dependency review on every repo with dependencies to review (the BI
 simulator and the studio, dependency-free, have none), and secret
-scanning everywhere — gitleaks in CI on five repos, GitHub push protection on
+scanning everywhere — gitleaks in CI on six repos, GitHub push protection on
 Net10Sudoku and the BI simulator. Deployed on free tiers — Azure and GitHub
 Pages — and built in collaboration with AI agents under the constraint the
 flagship demonstrates: generated code ships only after deterministic checks say
